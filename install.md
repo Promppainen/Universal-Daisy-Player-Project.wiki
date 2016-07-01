@@ -14,7 +14,7 @@ To serve Daisy 2.02 audio books you need
 4. Working Wan/internet or lan or localhost environment 
 5. Universal Daisy Player project software installed and configured to work 
 
-## What are the minium requirements to read books served by universal Daisy player project 
+## What are the minimum requirements to read books served by universal Daisy player project 
 1. The user needs a common html5 web browser 
 2. javascript enabled in browser.  This is usually on by default 
 3. For blind persons and visually impaired a screen reader software is recomended 
